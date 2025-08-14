@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "consumer": "node consumer.js"
+    "consumer": "node consumer.js",
+    "producer": "node producer.js"
   },
   "type": "module",
   "author": "Adi Wahyudi",
